@@ -45,7 +45,8 @@ function lastModifiedFor(route) {
 }
 
 export default function sitemap() {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.vedantabyvaishnogroup.com";
 
   const routes = discoverRoutes(APP_DIR).filter(
     (route) => !EXCLUDED_ROUTES.has(route),

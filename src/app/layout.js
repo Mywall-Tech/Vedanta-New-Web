@@ -6,7 +6,8 @@ import ScrollToTop from "@/components/ScrollToTop";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import AppToaster from "@/components/AppToaster";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL;
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.vedantabyvaishnogroup.com";
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 
 /** Pre-render every page to static HTML on the server (best for SEO). */
