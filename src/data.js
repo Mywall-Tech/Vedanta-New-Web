@@ -1705,6 +1705,65 @@ export const APARTMENT_PAGE_FAQS = [
 
 export const BLOGS = [
   {
+    slug: "before-you-pay-for-your-kufri-villa-the-deposit-cancellation-and-weather-questions-to",
+    title: "Before You Pay for Your Kufri Villa: The Deposit, Cancellation and Weather Questions to Settle First",
+    metaTitle: "Before You Pay for Your Kufri Villa: The Deposit, Cancellation and Weather Questions to Settle First",
+    excerpt: "Before booking a Kufri villa, confirm deposit amounts, cancellation policies, and how weather delays are handled with Vedanta in writing.",
+    category: "Stay",
+    date: "2026-12-30",
+    readTime: "6 min read",
+    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/bcee31a7-265b-495d-b4a5-ccfdc7f75938.png",
+    content: [
+      "You've picked the villa. The photos, the layout, the location near Kufri's pine forests all check out. But before any payment moves, there's a short list of financial and logistical questions worth nailing down in writing. None of these are red flags on Vedanta's part, they're simply the questions any careful buyer should ask before committing money to a Himalayan hill-station property, especially one being booked months ahead of travel.",
+      "This isn't a stated policy document. It's a guide to what you should be confirming directly with Vedanta before you pay, so there are no surprises later. Think of it as a practical rundown of the best villas in Kufri booking terms, the kind of detail that separates a confident reservation from a guessing game.",
+      {
+        h2: "What Deposit Should You Expect to Pay?"
+      },
+      "Most premium villa bookings in hill destinations require an upfront deposit to confirm the reservation, with the balance due closer to check-in. That's the general pattern across the villa rental industry, not a number specific to Kufri or to Vedanta.",
+      "What the deposit actually is for your villa, whether it's a flat amount or a percentage of the total stay cost, and when the remaining balance is due, varies by property and by season. Rather than assuming a figure based on what other villas charge elsewhere, ask Vedanta directly for the exact deposit amount, the payment schedule, and whether the deposit is refundable under any circumstances. Get this confirmed before you transfer anything.",
+      {
+        h2: "Understanding the Cancellation Policy"
+      },
+      "Cancellation policies for villa bookings typically scale with how close to check-in you cancel: cancel early and you may recover most of your deposit, cancel closer to the date and you may forfeit a larger portion or all of it. This is standard practice across the villa and vacation-rental industry generally, but it's not something you should assume applies to your Vedanta booking without confirming it.",
+      "Say your travel plans shift two months out because of a work commitment. Would you get a partial refund, a credit toward a future stay, or nothing at all? The answer depends entirely on the cancellation window Vedanta has set for your specific booking, and that window should be spelled out to you before payment, not discovered after the fact. Ask specifically: is there a free cancellation period, what happens at each stage closer to check-in, and is there any difference in terms between a standard cancellation and one triggered by circumstances outside your control.",
+      {
+        h2: "Can Snow or Weather Delay Your Kufri Trip?"
+      },
+      "Yes, it's possible, though not something to assume will happen. Kufri sits at a high elevation in the Himalayas (reported figures vary depending on the source), and winter snowfall is a real part of the season there, not a generic hill-station disclaimer. Heavier snow can occasionally affect road access to villas in the area, which is exactly why it's worth asking about rescheduling flexibility before you lock in your dates, rather than after you're already booked.",
+      "Here's a useful way to think about it: say a late-season snowfall closes the access road two days before your check-in. Would Vedanta allow you to shift your dates without penalty? Is there a defined weather-contingency clause, or would a delay be treated the same as a standard cancellation? These are different questions with potentially different answers, and the distinction matters financially. This doesn't mean disruption is likely or common for your travel window, it simply means Kufri's altitude and winter conditions make it a sensible thing to ask about upfront, where a beach or plains destination might not require the same question.",
+      {
+        h2: "Refund Terms Worth Clarifying"
+      },
+      "If you do cancel, or your trip is delayed by weather, the refund you receive could take several different forms: a full refund, a partial refund, a credit toward a future booking, or in some cases no refund at all, depending on timing and the reason for the change. None of these should be assumed. They need to come from Vedanta directly.",
+      "Worth clarifying specifically:",
+      {
+        list: [
+          "Whether a weather-related delay is treated differently from a personal cancellation when it comes to refund eligibility",
+          "Whether refunds are issued as cash back to your original payment method or as credit toward a rebooked stay",
+          "How long the refund process typically takes once approved",
+          "Whether any portion of the deposit is non-refundable under all circumstances, including weather disruption"
+        ]
+      },
+      "None of these answers should be guessed at or inferred from general industry norms. Ask Vedanta to confirm each one in writing before you pay, so you know exactly what you're agreeing to.",
+      {
+        h2: "Checklist: Questions to Confirm With Vedanta Before You Pay"
+      },
+      "Before you make any payment for your shortlisted villa, run through this list with Vedanta (and, where relevant, the Vaishno Group team managing the property) and get the answers in writing:",
+      {
+        list: [
+          "What is the exact deposit amount required, and when is the remaining balance due?",
+          "Under what circumstances, if any, is the deposit refundable?",
+          "What is the cancellation window, and how does the refund percentage change as check-in approaches?",
+          "Is there a separate weather-contingency clause for snow-related road closures or travel disruptions?",
+          "If my trip is delayed by weather, am I entitled to rescheduling without penalty, a partial refund, or credit?",
+          "If a refund applies, is it cash back or credit, and how long does processing typically take?",
+          "Can all of the above be sent to me in writing before I transfer payment?"
+        ]
+      },
+      "Getting these terms confirmed in writing isn't about distrust, it's simply good practice before any significant payment, especially for a property in a seasonal, high-altitude destination like Kufri. Once you have clear answers, the next step is straightforward: reach out to Vedanta by phone, email, or their enquiry form and ask for written confirmation of your deposit amount, cancellation window, and weather-contingency terms before you pay. That short conversation is what turns a shortlisted villa into a booking you can commit to with confidence."
+    ]
+  },
+  {
   slug: "why-your-agoda-price-for-a-kufri-villa-doesnt-match-vedantas-direct-rate",
   title: "Why Your Agoda Price for a Kufri Villa Doesn't Match Vedanta's Direct Rate",
   metaTitle: "Why Your Agoda Price for a Kufri Villa Doesn't Match Vedanta's Direct Rate",
