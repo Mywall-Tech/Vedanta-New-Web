@@ -1,0 +1,6 @@
+{
+  "url": "https://vedantabyvaishnogroup.com/blogs/{{slug}}",
+  "file": "src/data.js",
+  "array": "BLOGS",
+  "category": "Stay"
+}
